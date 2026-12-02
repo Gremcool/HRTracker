@@ -1,0 +1,9 @@
+# data and backups must never be committed (a committed .db overwrites live data on every deploy)
+*.db
+*.db-wal
+*.db-shm
+backups/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
